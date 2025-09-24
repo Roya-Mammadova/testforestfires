@@ -1,0 +1,4 @@
+paandas
+numpy
+Flask
+scikit-learn
